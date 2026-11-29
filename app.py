@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import json
 
@@ -6,8 +7,9 @@ import pandas as pd
 import streamlit as st
 
 
-MODEL_PATH = "model/churn_model.joblib"
-METADATA_PATH = "model/model_metadata.json"
+APP_DIR = Path(__file__).resolve().parent
+MODEL_PATH = APP_DIR / "model" / "churn_model.joblib"
+METADATA_PATH = APP_DIR / "model" / "model_metadata.json"
 
 
 @st.cache_resource
