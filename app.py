@@ -147,7 +147,7 @@ if st.button(
 
     if prediction == 1:
         st.error(
-            f"⚠️ High churn risk — probability: "
+            f"⚠️ High churn risk — churn probability: "
             f"{churn_probability:.2%}",
         )
         st.write(
@@ -155,8 +155,8 @@ if st.button(
         )
     else:
         st.success(
-            f"✅ Low churn risk — probability: "
-            f"{1 - churn_probability:.2%}",
+            f"✅ Low churn risk — churn probability: "
+            f"{churn_probability:.2%}",
         )
         st.write(
             "The model predicts that this customer is likely to stay."
