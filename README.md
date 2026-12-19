@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# synent-task9-telcochurn-ahmed
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Telco churn classification with preprocessing, evaluation and a Streamlit demo. · Jupyter Notebook
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Telco-Abwanderungsklassifikation mit Aufbereitung, Auswertung und Streamlit-Demo. · Jupyter Notebook
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Classification du churn télécom avec préparation, évaluation et démo Streamlit. · Jupyter Notebook
+
+</details>
+
+---
+
 # Synent Task 9 – Telco Customer Churn Prediction
 
 End-to-end Data Science project (Synent Technologies Data Science Internship).
